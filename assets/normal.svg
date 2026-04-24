@@ -1,0 +1,32 @@
+<svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+  <g transform="rotate(15 70 70)">
+    
+    <g transform="translate(10, 45) rotate(-12)">
+      <path d="M 8 40 Q 15 75 22 40 Z" fill="#FFC745" stroke="#E26A5A" stroke-width="1.5"/>
+      <path d="M 11 40 Q 15 55 19 40 Z" fill="#FF7675"/>
+      <rect x="0" y="0" width="30" height="42" rx="6" fill="#E26A5A" stroke="#2D3436" stroke-width="3.5"/>
+      <rect x="-3" y="10" width="36" height="8" fill="#5A6673" stroke="#2D3436" stroke-width="3.5"/>
+    </g>
+
+    <path d="M 105 35 Q 113 35 113 27 Q 113 35 121 35 Q 113 35 113 43 Q 113 35 105 35 Z" fill="#FFC745"/>
+    <path d="M 120 52 Q 125 52 125 47 Q 125 52 130 52 Q 125 52 125 57 Q 125 52 120 52 Z" fill="#FFC745"/>
+
+    <path d="M 70 40 
+             C 85 35, 105 45, 105 65 
+             C 105 85, 95 105, 85 105 
+             C 75 105, 75 85, 70 85 
+             C 65 85, 65 105, 55 105 
+             C 45 105, 35 85, 35 65 
+             C 35 45, 55 35, 70 40 Z" 
+          fill="#FFFFFF" stroke="#A8B1B8" stroke-width="4" stroke-linejoin="round"/>
+
+    <circle cx="53" cy="68" r="4.5" fill="#1E1E1E"/>
+    <circle cx="87" cy="68" r="4.5" fill="#1E1E1E"/>
+    
+    <path d="M 64 74 Q 70 81 76 74" fill="none" stroke="#1E1E1E" stroke-width="3.5" stroke-linecap="round"/>
+    
+    <ellipse cx="44" cy="74" rx="7" ry="4" fill="#FFAEC9"/>
+    <ellipse cx="96" cy="74" rx="7" ry="4" fill="#FFAEC9"/>
+    
+  </g>
+</svg>
